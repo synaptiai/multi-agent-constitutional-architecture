@@ -43,7 +43,7 @@ The constitutional architecture addresses five structural failure modes: simulta
 
 | Document | Description |
 |----------|-------------|
-| [RFC-001.md](./RFC-001.md) | Full specification (v0.2.0) |
+| [RFC-001.md](./RFC-001-multi-agent-constitutional-architecture-v0.2.md) | Full specification (v0.2.0) |
 
 ## Companion Essay
 
